@@ -45,6 +45,7 @@ Display the cost of the sandwich to the screen
             sandwichPrice = 5.45;
         }
 
+
         // ask age
         System.out.println("What is your age?: ");
         int age = scanner.nextInt();
