@@ -63,5 +63,7 @@ Display the cost of the sandwich to the screen
         double grandTotal = sandwichPrice * (1 - discount);
 
         System.out.println("Your total is: $" + grandTotal);
+
+
     }
 }
